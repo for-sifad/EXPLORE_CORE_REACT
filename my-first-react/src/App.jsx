@@ -1,6 +1,11 @@
 import './App.css';
 import ToDo from './ToDo';
-import ToDo2 from './ToDo2';
+import ToDo2 from './conditional/ToDo2';
+import ToDo3 from './conditional/ToDo3';
+import ToDo4 from './conditional/ToDo4';
+import ToDo5 from './conditional/ToDo5';
+import ToDo6 from './conditional/ToDo6';
+import ToDo7 from './conditional/ToDo7';
 
 function App() {
   const time = '50min'
@@ -24,6 +29,51 @@ function App() {
         <ToDo2 task='Learn React' isDone={true} time={time}></ToDo2>
         <ToDo2 task='Revise Js' isDone={true} time={'100'}></ToDo2>
         <ToDo2 task='Take A Shower' isDone={false}></ToDo2>
+      </div>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '30px'
+      }}>
+        <ToDo3 task='Learn React' isDone={true} time={time}></ToDo3>
+        <ToDo3 task='Revise Js' isDone={true} time={'100'}></ToDo3>
+        <ToDo3 task='Take A Shower' isDone={false}></ToDo3>
+      </div>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '20px'
+      }}>
+        <ToDo4 task='Learn React' isDone={true} time={50}></ToDo4>
+        <ToDo4 task='Revise Js' isDone={true} time={'100'}></ToDo4>
+        <ToDo4 task='Take A Shower' isDone={false}></ToDo4>
+      </div>
+
+      <div style={{
+        height: '6vh',
+        marginBottom: '50px'
+      }}>
+        <ToDo5 task='Learn React' isDone={true} time={50}></ToDo5>
+        <ToDo5 task='Revise Js' isDone={true} time={'100'}></ToDo5>
+        <ToDo5 task='Take A Shower' isDone={false}></ToDo5>
+      </div>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '50px'
+      }}>
+        <ToDo6 task='Learn React' isDone={true} time={50}></ToDo6>
+        <ToDo6 task='Revise Js' isDone={true} time={'100'}></ToDo6>
+        <ToDo6 task='Take A Shower' isDone={false}></ToDo6>
+      </div>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '50px'
+      }}>
+        <ToDo7 task='Learn React' isDone={true} time={50}></ToDo7>
+        <ToDo7 task='Revise Js' isDone={true} time={'100'}></ToDo7>
+        <ToDo7 task='Take A Shower' isDone={false}></ToDo7>
       </div>
 
       <Person></Person>
