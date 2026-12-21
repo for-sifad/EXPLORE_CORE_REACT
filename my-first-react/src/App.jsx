@@ -1,26 +1,41 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <section id="center">
-      
-          <h1>Get started</h1>
-        
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      <h1>Get started</h1>
+      <Person></Person>
+      <Sports></Sports>
+      <Pet></Pet>
+      <Person></Person>
+    </>
+  )
+}
+
+function Person() {
+  const name = 'Sifad';
+  const age = 19;
+  return (
+    <h2>I am a person {name} {age}</h2>
+  )
+}
+
+function Pet () {
+  return (
+    <h2>Cat</h2>
+  )
+}
+
+function Sports() {
+  return (
+    <>
+      <h2>Playing</h2>
+      <ul>
+        <li>Cricket</li>
+        <li>Football</li>
+      </ul>
+      <p>Losing</p>
     </>
   )
 }
