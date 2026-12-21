@@ -1,10 +1,31 @@
-import './App.css'
+import './App.css';
+import ToDo from './ToDo';
+import ToDo2 from './ToDo2';
 
 function App() {
-
+  const time = '50min'
   return (
     <>
       <h1>React Core Concepts</h1>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '50px'
+      }}>
+        <ToDo task='Learn React'></ToDo>
+        <ToDo task='Revise Js'></ToDo>
+        <ToDo task='Take A Shower'></ToDo>
+      </div>
+
+      <div style={{
+        height: '12vh',
+        marginBottom: '50px'
+      }}>
+        <ToDo2 task='Learn React' isDone={true} time={time}></ToDo2>
+        <ToDo2 task='Revise Js' isDone={true} time={'100'}></ToDo2>
+        <ToDo2 task='Take A Shower' isDone={false}></ToDo2>
+      </div>
+
       <Person></Person>
       <Sports></Sports>
       <Players name='Mushfic' runs='300'></Players>
@@ -20,9 +41,8 @@ function App() {
   )
 }
 
-
 function Players({ name, runs }) {
-  return(
+  return (
     <div style={{
       border: '1px solid yellow',
       borderRadius: '10px',
@@ -39,7 +59,7 @@ function Players({ name, runs }) {
 }
 
 function Salami({ event, amount = 0 }) {
-  return(
+  return (
     <>
       <h2>Salami For: {event}</h2>
       <h2>Amount: {amount}</h2>
