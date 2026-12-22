@@ -1,5 +1,6 @@
 import './App.css';
 import Counter from './Counter';
+import Batsman from './Batsman';
 
 function App() {
   function clickHandler() {
@@ -19,6 +20,7 @@ function App() {
       <section id="center">
         <h1>Get started</h1>
 
+        <Batsman></Batsman>
         <Counter></Counter>
 
         <button onClick={clickHandler}>Click Me</button>
