@@ -11,7 +11,7 @@ export default function Albams() {
     }, []);
 
     return <div>
-        <h2>PAlbams: {albams.length}</h2>
+        <h2>Albams: {albams.length}</h2>
         <div style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(3, 1fr)'

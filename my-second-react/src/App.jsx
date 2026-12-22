@@ -5,6 +5,7 @@ import Users from './Users';
 import { Suspense } from 'react';
 import Posts from './Posts';
 import Albams from './Albams';
+import StateCounter from './StateCounter';
 
 const fetchUsers = fetch('https://jsonplaceholder.typicode.com/users').then((res) => res.json());
 const fetchPosts = async () => {
@@ -33,15 +34,7 @@ function App() {
       <section id="center">
         <h1>Get started</h1>
 
-        <Albams></Albams>
-
-        <Suspense fallback={<p>...LOADING...</p>}>
-          <Users fetchUsers={fetchUsers}></Users>
-        </Suspense>
-
-        <Suspense fallback={<p>...LOADING...</p>}>
-        <Posts postPromise={postPromise}></Posts>
-        </Suspense>
+        <StateCounter></StateCounter>
 
         <Batsman></Batsman>
         <Counter></Counter>
@@ -51,6 +44,16 @@ function App() {
         <button onClick={clickHandler3}>Click Me</button>
         <button onClick={() => alert('Clicked 4.')}>Click Me</button>
         <button onClick={() => handlerAdd5(5)}>Click Me</button>
+
+        <Albams></Albams>
+
+        <Suspense fallback={<p>...LOADING...</p>}>
+          <Users fetchUsers={fetchUsers}></Users>
+        </Suspense>
+
+        <Suspense fallback={<p>...LOADING...</p>}>
+          <Posts postPromise={postPromise}></Posts>
+        </Suspense>
       </section>
     </>
   )
