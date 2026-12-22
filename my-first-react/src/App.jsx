@@ -6,12 +6,34 @@ import ToDo4 from './conditional/ToDo4';
 import ToDo5 from './conditional/ToDo5';
 import ToDo6 from './conditional/ToDo6';
 import ToDo7 from './conditional/ToDo7';
+import Actor from './Actor';
+import Singer from './Singer';
 
 function App() {
-  const time = '50min'
+  const time = '50min';
+
+  const actors = ['Shakib Khan', 'Salman Shah', 'Abdur Rajjak', 'Manna', 'Chanchal Chowdhury'];
+  const singers = [
+    { id: 1, name: 'Tahsan', age: 31 },
+    { id: 2, name: 'Fazlur', age: 60 },
+    { id: 3, name: 'Hridoy Khan', age: 40 },
+  ];
+
   return (
     <>
       <h1>React Core Concepts</h1>
+
+      <div style={{ margin: '40px' }}>
+        {
+          actors.map(actor => <Actor key={actor} actor={actor}></Actor>)
+        }
+      </div>
+
+      <div style={{ margin: '40px' }}>
+        {
+          singers.map(singer => <Singer key={singer.id} singer={singer}></Singer>)
+        }
+      </div>
 
       <div style={{
         height: '12vh',
@@ -76,17 +98,19 @@ function App() {
         <ToDo7 task='Take A Shower' isDone={false}></ToDo7>
       </div>
 
-      <Person></Person>
-      <Sports></Sports>
-      <Players name='Mushfic' runs='300'></Players>
-      <Players name='Tamim' runs='289'></Players>
-      <Pet></Pet>
-      <Salami event='Winter' amount='2000'></Salami>
-      <Salami event='Graduation'></Salami>
-      <Developer name='Sifad' tech='TypeScript'></Developer>
-      <Developer name='Hasib' tech='NextJs'></Developer>
-      <Developer name='Jahid' tech='JavaScript'></Developer>
-      <Person></Person>
+      <div>
+        <Person></Person>
+        <Sports></Sports>
+        <Players name='Mushfic' runs='300'></Players>
+        <Players name='Tamim' runs='289'></Players>
+        <Pet></Pet>
+        <Salami event='Winter' amount='2000'></Salami>
+        <Salami event='Graduation'></Salami>
+        <Developer name='Sifad' tech='TypeScript'></Developer>
+        <Developer name='Hasib' tech='NextJs'></Developer>
+        <Developer name='Jahid' tech='JavaScript'></Developer>
+        <Person></Person>
+      </div>
     </>
   )
 }

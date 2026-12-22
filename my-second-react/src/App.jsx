@@ -1,4 +1,5 @@
 import './App.css';
+import Counter from './Counter';
 
 function App() {
   function clickHandler() {
@@ -17,6 +18,9 @@ function App() {
     <>
       <section id="center">
         <h1>Get started</h1>
+
+        <Counter></Counter>
+
         <button onClick={clickHandler}>Click Me</button>
         <button onClick={function clickHandler2() { alert('Clicked 2.') }}>Click Me</button>
         <button onClick={clickHandler3}>Click Me</button>
