@@ -4,6 +4,7 @@ import Batsman from './Batsman';
 import Users from './Users';
 import { Suspense } from 'react';
 import Posts from './Posts';
+import Albams from './Albams';
 
 const fetchUsers = fetch('https://jsonplaceholder.typicode.com/users').then((res) => res.json());
 const fetchPosts = async () => {
@@ -31,6 +32,8 @@ function App() {
     <>
       <section id="center">
         <h1>Get started</h1>
+
+        <Albams></Albams>
 
         <Suspense fallback={<p>...LOADING...</p>}>
           <Users fetchUsers={fetchUsers}></Users>
