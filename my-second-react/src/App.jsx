@@ -6,10 +6,18 @@ import { Suspense } from 'react';
 import Posts from './Posts';
 import Albams from './Albams';
 import StateCounter from './StateCounter';
+import Toggle from './Toggle';
+import Companies from './Companies';
 
 const fetchUsers = fetch('https://jsonplaceholder.typicode.com/users').then((res) => res.json());
+
 const fetchPosts = async () => {
   const res = await fetch('https://jsonplaceholder.typicode.com/posts');
+  return res.json();
+}
+
+const fetchCompanies = async () => {
+  const res = await fetch('https://jsonplaceholder.typicode.com/users')
   return res.json();
 }
 
@@ -29,11 +37,13 @@ function App() {
 
   const postPromise = fetchPosts();
 
+  const companiesPromise = fetchCompanies();
+
   return (
     <>
       <section id="center">
         <h1>Get started</h1>
-
+        <Toggle></Toggle>
         <StateCounter></StateCounter>
 
         <Batsman></Batsman>
@@ -44,6 +54,10 @@ function App() {
         <button onClick={clickHandler3}>Click Me</button>
         <button onClick={() => alert('Clicked 4.')}>Click Me</button>
         <button onClick={() => handlerAdd5(5)}>Click Me</button>
+
+        <Suspense fallback={<p>...LOADING...</p>}>
+          <Companies companiesPromise={companiesPromise}></Companies>
+        </Suspense>
 
         <Albams></Albams>
 

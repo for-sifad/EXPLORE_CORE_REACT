@@ -20,7 +20,7 @@ export default function StateCounter() {
     }
 
     return (
-        <div>
+        <div className='card'>
             <h2>Count: {count}</h2>
             <button onClick={addHandler}>Add One</button>
             <button onClick={removeHandler}>Remove One</button>
