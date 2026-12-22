@@ -1,6 +1,15 @@
 import './App.css';
 import Counter from './Counter';
 import Batsman from './Batsman';
+import Users from './Users';
+import { Suspense } from 'react';
+import Posts from './Posts';
+
+const fetchUsers = fetch('https://jsonplaceholder.typicode.com/users').then((res) => res.json());
+const fetchPosts = async () => {
+  const res = await fetch('https://jsonplaceholder.typicode.com/posts');
+  return res.json();
+}
 
 function App() {
   function clickHandler() {
@@ -15,10 +24,21 @@ function App() {
     const number = num + 5;
     alert('added', number)
   }
+
+  const postPromise = fetchPosts();
+
   return (
     <>
       <section id="center">
         <h1>Get started</h1>
+
+        <Suspense fallback={<p>...LOADING...</p>}>
+          <Users fetchUsers={fetchUsers}></Users>
+        </Suspense>
+
+        <Suspense fallback={<p>...LOADING...</p>}>
+        <Posts postPromise={postPromise}></Posts>
+        </Suspense>
 
         <Batsman></Batsman>
         <Counter></Counter>
