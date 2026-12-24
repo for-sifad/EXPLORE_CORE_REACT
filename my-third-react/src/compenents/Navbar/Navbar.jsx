@@ -44,7 +44,7 @@ const Navbar = () => {
             <X onClick={() => setOpen(!open)} className='md:hidden' />
         }
 
-        <ul className={`md:hidden absolute top-10 ${open ? 'opacity-0' : 'opacity-100'} duration-600 transition-all`}>{links}</ul>
+        <ul className={`md:hidden z-10 absolute top-10 ${open ? 'opacity-0' : 'opacity-100'} duration-600 transition-all`}>{links}</ul>
         <span className='ml-1'>My Nav.</span>
       </h2>
       <ul className='hidden md:flex gap-6'>

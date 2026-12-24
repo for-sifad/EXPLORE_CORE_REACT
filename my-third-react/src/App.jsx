@@ -3,6 +3,7 @@ import './App.css';
 import Hero from './compenents/Hero/Hero';
 import Navbar from './compenents/Navbar/Navbar';
 import PricingOptions from './compenents/PricingOptions/PricingOptions';
+import ResultsChart from './compenents/ResultsChart/ResultsChart';
 
 const pricings = fetch('../public/pricingData.json').then((res) => res.json())
 
@@ -17,6 +18,8 @@ function App() {
         <Suspense fallback={<span className="loading loading-spinner loading-lg"></span>}>
           <PricingOptions pricings={pricings}></PricingOptions>
         </Suspense>
+
+        <ResultsChart></ResultsChart>
       </main>
     </>
   )
