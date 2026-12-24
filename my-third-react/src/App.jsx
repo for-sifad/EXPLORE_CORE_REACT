@@ -1,12 +1,16 @@
 import './App.css';
 import Hero from './compenents/Hero/Hero';
+import Navbar from './compenents/Navbar/Navbar';
 
 function App() {
 
   return (
-    <div>
+    <>
+    <header>
+      <Navbar></Navbar>
       <Hero></Hero>
-    </div>
+    </header>
+    </>
   )
 }
 

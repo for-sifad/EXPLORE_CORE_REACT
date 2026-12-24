@@ -1,6 +1,6 @@
 const Hero = () => {
     return (
-       <div className="hero bg-base-200 min-h-screen w-full">
+       <div className="hero h-[88vh] w-full">
   <div className="hero-content flex-col lg:flex-row-reverse justify-between w-2/3">
     <img
       alt="Tailwind CSS hero component"
