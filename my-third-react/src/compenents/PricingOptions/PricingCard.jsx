@@ -1,20 +1,23 @@
-import { Check} from "lucide-react";
+import { Check } from "lucide-react";
 
 const PricingCard = ({ pricing }) => {
-    console.log(pricing)
-    const { name, price, description, features } = pricing;
+    const { name, price, description, popular, features } = pricing;
 
     return (
         <div className="bg-slate-100 text-black p-8 h-fit">
-            <h2 className="text-3xl">{name}</h2>
-            <h4 className="text-xl font-bold underline">{price}</h4>
-            <p className="text-xl leading-4.5 mt-1.5 mb-2">{description}</p>
+            {
+                popular && <span class="badge badge-xs badge-warning">Most Popular</span>
+            }
+            <h2 className="text-3xl font-bold mb-1">{name}</h2>
+            <h4 className="text-sm font-bold underline">{price}</h4>
+            <p className="text-xl leading-5 mt-3 mb-2">{description}</p>
             <ol>
-                <h2 className="text-xl">Features</h2>
+                <h2 className="text-xl mb-0.5">Features</h2>
                 {
-                    features.map(feature => <li className="leading-4.5 mb-1 flex gap-1"><Check />{feature}</li>)
+                    features.map(feature => <li className="leading-4.5 flex gap-1 text-[12px]"><Check />{feature}</li>)
                 }
             </ol>
+            <button className="btn btn-warning mt-3">Subscribe</button>
         </div>
     );
 };
