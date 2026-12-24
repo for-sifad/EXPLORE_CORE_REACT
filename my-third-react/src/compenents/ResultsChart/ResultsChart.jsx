@@ -4,72 +4,72 @@ const resultData = [
     {
         "student_id": 1,
         "name": "Alice",
-        "physics": 5,
+        "physics": 90,
         "chemistry": 90,
-        "math": 88
+        "math": 90
     },
     {
         "student_id": 2,
         "name": "Bob",
-        "physics": 92,
+        "physics": 88,
         "chemistry": 85,
-        "math": 91
+        "math": 87
     },
     {
         "student_id": 3,
         "name": "Charlie",
-        "physics": 78,
-        "chemistry": 82,
+        "physics": 81,
+        "chemistry": 85,
         "math": 80
     },
     {
         "student_id": 4,
         "name": "David",
-        "physics": 18,
-        "chemistry": 86,
-        "math": 92
+        "physics": 71,
+        "chemistry": 75,
+        "math": 72
     },
     {
         "student_id": 5,
         "name": "Eva",
-        "physics": 95,
-        "chemistry": 91,
-        "math": 93
+        "physics": 60,
+        "chemistry": 68,
+        "math": 66
     },
     {
         "student_id": 6,
         "name": "Frank",
-        "physics": 70,
-        "chemistry": 78,
-        "math": 85
+        "physics": 10,
+        "chemistry": 12,
+        "math": 18
     },
     {
         "student_id": 7,
         "name": "Grace",
-        "physics": 91,
-        "chemistry": 94,
-        "math": 90
+        "physics": 50,
+        "chemistry": 54,
+        "math": 58
     },
     {
         "student_id": 8,
         "name": "Hank",
         "physics": 40,
-        "chemistry": 72,
-        "math": 75
+        "chemistry": 42,
+        "math": 47
     },
     {
         "student_id": 9,
         "name": "Ivy",
-        "physics": 77,
-        "chemistry": 80,
-        "math": 78
+        "physics": 80,
+        "chemistry": 84,
+        "math": 82
     },
     {
         "student_id": 10,
         "name": "Jack",
-        "physics": 89,
-        "chemistry": 87,
-        "math": 90
+        "physics": 55,
+        "chemistry": 47,
+        "math": 30
     }
 ]
 
@@ -77,7 +77,7 @@ const ResultsChart = () => {
     return (
         <div className="mx-4 md:mx-auto w-auto md:mt-40">
             <LineChart
-                style={{ width: '100%', aspectRatio: 1.618, maxWidth: 800, margin: '0 auto' }}
+                style={{ width: '100%', maxWidth: 600, maxHeight: '70vh', aspectRatio: 1.618, margin: '0 auto' }}
                 responsive
                 data={resultData}
             >
@@ -90,6 +90,8 @@ const ResultsChart = () => {
                 />
 
                 <Line dataKey="physics" stroke="#6366f1" strokeWidth={3} />
+                <Line dataKey="chemistry" stroke="#FCB700" strokeWidth={3} />
+                <Line dataKey="math" stroke="#800122" strokeWidth={3} />
                 <XAxis dataKey="name" />
                 <YAxis width="auto" label={{ value: 'UV', position: 'insideLeft', angle: -90 }} />
                 <Legend />

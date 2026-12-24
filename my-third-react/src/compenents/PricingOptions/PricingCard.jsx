@@ -6,7 +6,7 @@ const PricingCard = ({ pricing }) => {
     return (
         <div className="bg-slate-100 text-black p-8 h-fit">
             {
-                popular && <span class="badge badge-xs badge-warning">Most Popular</span>
+                popular && <span className="badge badge-xs badge-warning">Most Popular</span>
             }
             <h2 className="text-3xl font-bold mb-1">{name}</h2>
             <h4 className="text-sm font-bold underline">{price}</h4>
@@ -14,7 +14,7 @@ const PricingCard = ({ pricing }) => {
             <ol>
                 <h2 className="text-xl mb-0.5">Features</h2>
                 {
-                    features.map(feature => <li className="leading-4.5 flex gap-1 text-[12px]"><Check />{feature}</li>)
+                    features.map((feature, index) => <li key={index} className="leading-4.5 flex gap-1 text-[12px]"><Check />{feature}</li>)
                 }
             </ol>
             <button className="btn btn-warning mt-3">Subscribe</button>
